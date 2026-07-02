@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>✿ mi diario kawaii ✿</title>
+  <title>🌷 el rincón de susana ✿</title>
   <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Pixelify+Sans:wght@400;700&display=swap" rel="stylesheet">
   <style>
     :root {
@@ -11,7 +11,8 @@
       --pink-dark: #f4a0be;
       --lavender: #e8d5f5;
       --mint: #c8f0e0;
-      --yellow: #fdf0b0;
+      --caramel: #e8c9a0;
+      --caramel-dark: #d4a870;
       --peach: #fde0c8;
       --text: #5a3a5a;
       --text-soft: #9a7a9a;
@@ -26,16 +27,15 @@
       background-image:
         radial-gradient(circle at 20% 20%, #fce4f0 0%, transparent 40%),
         radial-gradient(circle at 80% 80%, #e8d5f5 0%, transparent 40%),
-        radial-gradient(circle at 50% 50%, #d5eef5 0%, transparent 60%);
+        radial-gradient(circle at 50% 50%, #fdecd5 0%, transparent 60%);
       font-family: 'Nunito', sans-serif;
       color: var(--text);
       min-height: 100vh;
       padding: 20px;
     }
 
-    /* Estrellas de fondo animadas */
     body::before {
-      content: "✦ ✧ ✦ ✧ ✦ ✧ ✦ ✧ ✦ ✧ ✦ ✧ ✦ ✧ ✦ ✧ ✦ ✧ ✦ ✧ ✦ ✧ ✦";
+      content: "🍂 ✦ ☕ ✦ 🍂 ✦ ☕ ✦ 🍂 ✦ ☕ ✦ 🍂 ✦ ☕ ✦ 🍂 ✦ ☕ ✦ 🍂 ✦ ☕ ✦";
       position: fixed;
       top: 10px;
       left: 0;
@@ -76,10 +76,10 @@
 
     .site-title {
       font-family: 'Pixelify Sans', monospace;
-      font-size: 2.6rem;
+      font-size: 2.4rem;
       color: #d46fa0;
       text-shadow: 3px 3px 0 #f9c8d9, 5px 5px 0 #e8d5f5;
-      letter-spacing: 2px;
+      letter-spacing: 1px;
     }
 
     .site-subtitle {
@@ -145,7 +145,7 @@
 
     @media (max-width: 680px) {
       .grid { grid-template-columns: 1fr; }
-      .site-title { font-size: 1.8rem; }
+      .site-title { font-size: 1.7rem; }
     }
 
     /* ── CARD BASE ── */
@@ -175,6 +175,24 @@
       background: linear-gradient(to right, var(--pink), transparent);
       border-radius: 2px;
     }
+
+    .intro-text {
+      font-size: 0.9rem;
+      line-height: 1.8;
+    }
+
+    /* ── LISTA DE COSAS ── */
+    .list-kawaii { list-style: none; }
+    .list-kawaii li {
+      padding: 6px 0;
+      font-size: 0.88rem;
+      border-bottom: 1px dashed var(--border);
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+      line-height: 1.5;
+    }
+    .list-kawaii li:last-child { border-bottom: none; }
 
     /* ── ENTRADA DEL BLOG ── */
     .post {
@@ -250,6 +268,16 @@
       line-height: 1.5;
     }
 
+    .profile-quote {
+      text-align: center;
+      font-size: 0.78rem;
+      color: var(--caramel-dark);
+      font-style: italic;
+      margin-top: 10px;
+      border-top: 1.5px dashed var(--border);
+      padding-top: 10px;
+    }
+
     .stats-row {
       display: flex;
       justify-content: space-around;
@@ -294,48 +322,6 @@
     .np-song { font-weight: 800; color: #c05890; }
     .np-artist { color: var(--text-soft); }
 
-    /* ── MOOD ── */
-    .mood-bar {
-      display: flex;
-      flex-direction: column;
-      gap: 8px;
-    }
-
-    .mood-item {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      font-size: 0.82rem;
-    }
-
-    .mood-label { width: 70px; color: var(--text-soft); font-size: 0.78rem; }
-
-    .mood-track {
-      flex: 1;
-      height: 10px;
-      background: var(--lavender);
-      border-radius: 10px;
-      overflow: hidden;
-    }
-
-    .mood-fill {
-      height: 100%;
-      border-radius: 10px;
-      transition: width 1s ease;
-    }
-
-    /* ── LISTA DE COSAS ── */
-    .list-kawaii { list-style: none; }
-    .list-kawaii li {
-      padding: 5px 0;
-      font-size: 0.85rem;
-      border-bottom: 1px dashed var(--border);
-      display: flex;
-      align-items: center;
-      gap: 8px;
-    }
-    .list-kawaii li:last-child { border-bottom: none; }
-
     /* ── FOOTER ── */
     footer {
       text-align: center;
@@ -353,7 +339,7 @@
 
     /* ── MARQUEE ── */
     .marquee-wrap {
-      background: linear-gradient(to right, var(--pink), var(--lavender), var(--mint), var(--pink));
+      background: linear-gradient(to right, var(--pink), var(--lavender), var(--caramel), var(--pink));
       border-radius: 30px;
       padding: 6px 0;
       overflow: hidden;
@@ -361,7 +347,7 @@
       border: 2px solid var(--border);
       font-size: 0.82rem;
       font-weight: 700;
-      color: #c05890;
+      color: #7a3a5a;
     }
 
     marquee { letter-spacing: 2px; }
@@ -372,18 +358,18 @@
 
   <!-- HEADER -->
   <header>
-    <div class="deco-row">🌸 ꒰ ˘͈ᵕ˘͈ ꒱ 🌸</div>
-    <h1 class="site-title">✿ mi pequeño rincón ✿</h1>
-    <p class="site-subtitle">un diario lleno de cosas bonitas y momentos especiales ♡</p>
-    <div class="deco-row" style="animation-delay:0.3s">🍓 🌷 ⭐ 🌷 🍓</div>
+    <div class="deco-row">🌷 ꒰ ˘͈ᵕ˘͈ ꒱ 🌷</div>
+    <h1 class="site-title">🌷 ¡hola! soy susana</h1>
+    <p class="site-subtitle">bienvenido/a a mi pequeño rincón de internet ☕📚</p>
+    <div class="deco-row" style="animation-delay:0.3s">🍂 🎀 ☕ 🎀 🍂</div>
   </header>
 
   <!-- NAV -->
   <nav>
     <a href="#">🏠 inicio</a>
     <a href="#">📖 diario</a>
-    <a href="#">🖼️ galería</a>
-    <a href="#">💌 sobre mí</a>
+    <a href="#">🎧 playlist</a>
+    <a href="#">🎬 obsesiones</a>
     <a href="#">🔗 links</a>
     <a href="#">📬 guestbook</a>
   </nav>
@@ -391,68 +377,88 @@
   <!-- MARQUEE -->
   <div class="marquee-wrap">
     <marquee>
-      ✦ bienvenida/o a mi sitio ✦ hecho con amor ✦ sírvete un té 🍵 ✦ todo kawaii todo bonito ✦ gracias por visitar ✦ vuelve pronto ♡ ✦
+      ✦ la curiosidad siempre gana 🤎 ✦ mentalmente en otoño los 365 días del año 🍂 ✦ sobrevivo gracias al café ☕ ✦ gracias por visitar, vuelve pronto ♡ ✦
     </marquee>
   </div>
 
   <!-- GRID PRINCIPAL -->
   <div class="grid">
 
-    <!-- COLUMNA PRINCIPAL: BLOG -->
+    <!-- COLUMNA PRINCIPAL -->
     <main>
 
-      <!-- ENTRADA 1 -->
+      <!-- INTRO -->
+      <div class="card">
+        <div class="card-title">💌 sobre mí</div>
+        <p class="intro-text">
+          tengo 15 años y una cantidad preocupante de hobbies, así que resumirlos todos sería
+          imposible. cuando no estoy escribiendo, probablemente esté viendo una película,
+          leyendo un libro, haciendo un edit, organizando mi vida en Notion o investigando
+          algún tema que descubrí hace cinco minutos. 🤓
+        </p>
+      </div>
+
+      <!-- COSAS QUE ME DEFINEN -->
+      <div class="card">
+        <div class="card-title">🎀 cosas que me definen</div>
+        <ul class="list-kawaii">
+          <li>✍️ escritora en proceso (y futura editora)</li>
+          <li>🎬 cinéfila hasta niveles preocupantes</li>
+          <li>📖 lectora compulsiva de fantasía, clásicos y cualquier libro que llame mi atención</li>
+          <li>♟️ ajedrecista por diversión</li>
+          <li>🎨 me encantan el diseño, los collages, los edits y todo lo creativo</li>
+          <li>📷 fan de la fotografía, Pinterest y las cosas aesthetic</li>
+          <li>☕ sobrevivo gracias al café</li>
+          <li>🍂 vivo mentalmente en otoño los 365 días del año</li>
+          <li>🌎 me apasionan los idiomas, viajar y conocer culturas diferentes</li>
+        </ul>
+      </div>
+
+      <!-- ENTRADAS DEL DIARIO -->
       <div class="card">
         <div class="card-title">📝 últimas entradas</div>
 
         <article class="post">
           <div class="post-date">📅 30 de junio, 2026</div>
-          <div class="post-title">☁️ un día en el mercado de flores</div>
+          <div class="post-title">🎀 edits hasta las 2am (otra vez)</div>
           <div class="post-body">
-            hoy fui al mercado y había tantas flores que casi lloro 😭🌷
-            compré un ramo de peonías rosas y una plantita de romero para mi ventana.
-            el señor del puesto me regaló una margarita extra porque dijo que tenía
-            "cara de querer flores" 💐 ¿eso es un halago? lo tomo como halago.
-            <br><br>
-            luego tomé un té de frutas en esa cafetería nueva con decoración muy cute.
-            el vaso tenía forma de fresa 🍓 definitivamente vuelvo.
+            juro que solo iba a ajustar una transición de 0,3 segundos y de repente ya eran
+            las 2am 😭 pero quedó bien bonito así que no me arrepiento del todo.
           </div>
           <div class="post-tags">
-            <span class="tag">🌸 cotidiano</span>
-            <span class="tag">🌿 naturaleza</span>
-            <span class="tag">☕ cafés</span>
+            <span class="tag">🎨 edits</span>
+            <span class="tag">🌙 noche</span>
           </div>
         </article>
 
         <article class="post">
           <div class="post-date">📅 27 de junio, 2026</div>
-          <div class="post-title">🎨 empecé mi nuevo cuaderno de bocetos</div>
+          <div class="post-title">☕ encontré una cafetería nueva</div>
           <div class="post-body">
-            por fin abrí el cuaderno que llevaba meses en el cajón (¡demasiado bonito para usarlo!
-            ya saben cómo somos 😅). dibujé un gatito con sombrero de hongo y quedó tan gracioso
-            que se lo mostré a mi gato real y creo que se ofendió un poco.
+            estaba investigando cafeterías aesthetic en Pinterest (como siempre) y encontré
+            una que tenía toda la vibra otoñal que me encanta, aunque sea junio. me llevé mi
+            cuaderno y escribí dos páginas de mi historia sin darme cuenta.
           </div>
           <div class="post-tags">
-            <span class="tag">🎨 arte</span>
-            <span class="tag">🐱 gatos</span>
+            <span class="tag">☕ cafés</span>
+            <span class="tag">✍️ escritura</span>
           </div>
         </article>
 
         <article class="post">
           <div class="post-date">📅 24 de junio, 2026</div>
-          <div class="post-title">🌙 reflexiones de medianoche</div>
+          <div class="post-title">🧟 maratón de Resident Evil</div>
           <div class="post-body">
-            a veces pienso que la vida es como un cuaderno en blanco y nosotros elegimos
-            qué dibujar en cada página. hoy elegí dibujar algo bonito 🌟
-            <br><br>
-            también comí unas galletas de mantequilla a las 12am y no me arrepiento para nada.
+            volví a caer en el hoyo de Resident Evil otra vez. terminé analizando la película
+            como si me pagaran por ello y anotando teorías en uno de mis mil cuadernos. 📝
           </div>
           <div class="post-tags">
-            <span class="tag">🌙 reflexiones</span>
-            <span class="tag">🍪 comida</span>
+            <span class="tag">🎬 cine</span>
+            <span class="tag">🧟 obsesiones</span>
           </div>
         </article>
       </div>
+
     </main>
 
     <!-- SIDEBAR -->
@@ -460,83 +466,53 @@
 
       <!-- PERFIL -->
       <div class="card">
-        <div class="card-title">👤 sobre mí</div>
-        <div class="profile-pic">🌸</div>
-        <div class="profile-name">hana ✿</div>
+        <div class="card-title">👤 perfil</div>
+        <div class="profile-pic">🌷</div>
+        <div class="profile-name">susana</div>
         <div class="profile-bio">
-          amante del té, los gatos y los días nublados.<br>
-          coleccionista de cosas bonitas 🌷<br>
-          ella / she
+          15 años · escritora en proceso<br>
+          lectora, cinéfila y adicta al café ☕
         </div>
-        <div class="stats-row">
-          <div class="stat">
-            <div class="stat-num">23</div>
-            <div class="stat-label">entradas</div>
-          </div>
-          <div class="stat">
-            <div class="stat-num">🌿</div>
-            <div class="stat-label">plantas</div>
-          </div>
-          <div class="stat">
-            <div class="stat-num">1</div>
-            <div class="stat-label">gato jefe</div>
-          </div>
-        </div>
+        <div class="profile-quote">"la curiosidad siempre gana" 🤎</div>
       </div>
 
       <!-- AHORA ESCUCHANDO -->
       <div class="card">
-        <div class="card-title">🎵 ahora escuchando</div>
-        <div class="now-playing">
+        <div class="card-title">🎧 mi playlist</div>
+        <div class="now-playing" style="margin-bottom:10px;">
           <div class="np-icon">💿</div>
           <div class="np-info">
-            <div class="np-song">Strawberry Fields</div>
-            <div class="np-artist">lo-fi café vibes</div>
+            <div class="np-song">Lana Del Rey</div>
+            <div class="np-artist">🍂 modo otoño activado</div>
           </div>
         </div>
-      </div>
-
-      <!-- ESTADO DE ÁNIMO -->
-      <div class="card">
-        <div class="card-title">🌈 estado de ánimo</div>
-        <div class="mood-bar">
-          <div class="mood-item">
-            <span class="mood-label">🌸 feliz</span>
-            <div class="mood-track">
-              <div class="mood-fill" style="width:85%; background:linear-gradient(to right,#f9c8d9,#f4a0be)"></div>
-            </div>
-          </div>
-          <div class="mood-item">
-            <span class="mood-label">☕ calmada</span>
-            <div class="mood-track">
-              <div class="mood-fill" style="width:90%; background:linear-gradient(to right,#c8f0e0,#9ad8b8)"></div>
-            </div>
-          </div>
-          <div class="mood-item">
-            <span class="mood-label">✨ creativa</span>
-            <div class="mood-track">
-              <div class="mood-fill" style="width:70%; background:linear-gradient(to right,#e8d5f5,#c8a0e8)"></div>
-            </div>
-          </div>
-          <div class="mood-item">
-            <span class="mood-label">😴 cansada</span>
-            <div class="mood-track">
-              <div class="mood-fill" style="width:40%; background:linear-gradient(to right,#fdf0b0,#f0d080)"></div>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- ACTUALMENTE -->
-      <div class="card">
-        <div class="card-title">📌 actualmente</div>
         <ul class="list-kawaii">
-          <li>📚 leyendo: <strong>La Ladrona de Libros</strong></li>
-          <li>🎮 jugando: <strong>Stardew Valley</strong></li>
-          <li>🍵 bebiendo: <strong>té de manzanilla</strong></li>
-          <li>🌱 cuidando: <strong>3 nuevas plantas</strong></li>
-          <li>🎨 creando: <strong>mi cuaderno de bocetos</strong></li>
+          <li>🩵 Taylor Swift</li>
+          <li>🤖 soundtrack de FNAF</li>
+          <li>🎬 bandas sonoras de películas</li>
+          <li>✨ (y unas cuantas playlists más...)</li>
         </ul>
+      </div>
+
+      <!-- OBSESIONES ACTUALES -->
+      <div class="card">
+        <div class="card-title">🎥 obsesiones actuales</div>
+        <ul class="list-kawaii">
+          <li>🧟 Resident Evil</li>
+          <li>📚 escribir historias</li>
+          <li>🎞️ analizar películas a fondo</li>
+          <li>☕ buscar cafeterías bonitas</li>
+          <li>🎀 hacer edits hasta tarde</li>
+        </ul>
+      </div>
+
+      <!-- DATO CURIOSO -->
+      <div class="card">
+        <div class="card-title">📌 dato curioso</div>
+        <p class="intro-text" style="font-size:0.85rem;">
+          tengo más cuadernos, notas y listas de las que cualquier persona necesita.
+          si se me ocurre una idea, probablemente ya esté escrita en algún sitio. 📝
+        </p>
       </div>
 
     </aside>
@@ -544,11 +520,8 @@
 
   <!-- FOOTER -->
   <footer>
-    <p>✦ hecho con ♡ y mucho té ✦ hosteado en <a href="https://neocities.org" target="_blank">neocities</a> ✦</p>
-    <p style="margin-top:6px">© 2026 hana ✿ — última actualización: junio 2026</p>
-    <p style="margin-top:10px; font-size:0.7rem; opacity:0.6;">
-      🌸 visitas: <span style="color:#d46fa0">1,247</span> 🌸
-    </p>
+    <p>✦ hecho con ♡ y mucho café ✦ hosteado en <a href="https://neocities.org" target="_blank">neocities</a> ✦</p>
+    <p style="margin-top:6px">© 2026 susana 🌷 — última actualización: junio 2026</p>
   </footer>
 
 </div>
