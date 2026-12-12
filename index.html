@@ -51,6 +51,7 @@
           <a class="nav-btn" href="#process">⚙️ The Writing Process</a>
           <a class="nav-btn" href="#literature">📖 Literature &amp; Storytelling</a>
           <a class="nav-btn" href="#inspiration">✨ Inspiration</a>
+          <a class="nav-btn" href="#reading">📚 Recommended Reading</a>
           <a class="nav-btn" href="#about">💌 About</a>
         </div>
       </nav>
@@ -75,6 +76,13 @@
         <p>Here you'll find guides, references, prompts, tools, and a lot of encouragement. There's no single "right" way to write, so take what's useful and leave the rest.</p>
       </section>
 
+      <!-- TIP OF THE DAY -->
+      <section class="panel tip-panel" id="tip">
+        <h2>✎ writing tip of the day</h2>
+        <p class="tip-text" id="tipText">Write the messy first draft. You can edit a bad page, but you can't edit a blank one.</p>
+        <p class="tip-note">a new tip every day ✧</p>
+      </section>
+
       <!-- EXPLORE -->
       <section class="panel" id="explore">
         <h2>✎ explore the room</h2>
@@ -86,7 +94,7 @@
           <a class="explore-card" href="#process"><span class="icon">⚙️</span><span class="label">Process</span></a>
           <a class="explore-card" href="#literature"><span class="icon">📖</span><span class="label">Stories</span></a>
           <a class="explore-card" href="#inspiration"><span class="icon">✨</span><span class="label">Inspiration</span></a>
-          <a class="explore-card" href="#about"><span class="icon">💌</span><span class="label">About</span></a>
+          <a class="explore-card" href="#reading"><span class="icon">📚</span><span class="label">Reading</span></a>
         </div>
       </section>
 
@@ -98,6 +106,108 @@
           <button class="btn-retro" id="promptBtn" type="button">🎲 GIVE ME A PROMPT</button>
           <noscript><p class="noscript">This button needs JavaScript to work ✧</p></noscript>
         </div>
+      </section>
+
+      <!-- STORY IDEA MIXER -->
+      <section class="panel" id="ideas">
+        <h2>✎ story idea mixer</h2>
+        <div class="prompt-box">
+          <div class="idea-grid" aria-live="polite">
+            <div class="idea-cell">
+              <span class="idea-label">setting</span>
+              <span class="idea-value" id="ideaSetting">?</span>
+            </div>
+            <div class="idea-cell">
+              <span class="idea-label">character</span>
+              <span class="idea-value" id="ideaCharacter">?</span>
+            </div>
+            <div class="idea-cell">
+              <span class="idea-label">problem</span>
+              <span class="idea-value" id="ideaProblem">?</span>
+            </div>
+          </div>
+          <button class="btn-retro" id="ideaBtn" type="button">🎰 MIX AN IDEA</button>
+          <p class="idea-note">treat the result as a spark, not a finished story ✧</p>
+          <noscript><p class="noscript">This button needs JavaScript to work ✧</p></noscript>
+        </div>
+      </section>
+
+      <!-- WRITING SPRINT TIMER -->
+      <section class="panel" id="sprint">
+        <h2>✎ writing sprint timer</h2>
+        <div class="timer-box">
+          <div class="timer-display" id="timerDisplay" role="timer">10:00</div>
+
+          <div class="timer-presets" role="group" aria-label="Sprint length">
+            <button class="btn-mini" type="button" data-min="5" aria-pressed="false">5 min</button>
+            <button class="btn-mini" type="button" data-min="10" aria-pressed="true">10 min</button>
+            <button class="btn-mini" type="button" data-min="15" aria-pressed="false">15 min</button>
+          </div>
+
+          <div class="timer-controls">
+            <button class="btn-retro" id="timerStart" type="button">▶ START</button>
+            <button class="btn-retro btn-alt" id="timerReset" type="button">↺ RESET</button>
+          </div>
+
+          <p class="timer-msg" id="timerMsg" aria-live="polite">pick a time, press start, and write without stopping ✧</p>
+          <noscript><p class="noscript">The timer needs JavaScript to work ✧</p></noscript>
+        </div>
+      </section>
+
+      <!-- EXERCISES -->
+      <section class="panel" id="exercises">
+        <h2>✎ creative exercises</h2>
+
+        <details class="exercise">
+          <summary>🧍 Character questions</summary>
+          <ul>
+            <li>What does your character want right now, in this exact moment?</li>
+            <li>What are they afraid someone will find out?</li>
+            <li>What's inside their bag or pockets?</li>
+            <li>What do they do when they're nervous?</li>
+            <li>Who would they call at 3 a.m.?</li>
+          </ul>
+        </details>
+
+        <details class="exercise">
+          <summary>🌍 Worldbuilding questions</summary>
+          <ul>
+            <li>What do people eat on a totally ordinary day?</li>
+            <li>What's the most common job here?</li>
+            <li>What's considered rude here that wouldn't be anywhere else?</li>
+            <li>What do people do for fun?</li>
+            <li>What does this place sound like at night?</li>
+            <li>What's a rule everyone follows but nobody remembers why?</li>
+          </ul>
+        </details>
+
+        <details class="exercise">
+          <summary>💬 Dialogue challenges</summary>
+          <ul>
+            <li>Write a conversation of ten or more lines where one character wants something and never asks for it directly.</li>
+            <li>Write an argument where both characters are really talking about something else (a fight about dishes that is secretly about feeling unappreciated).</li>
+            <li>Write a scene using only dialogue, with no description at all. Can the reader still tell where they are?</li>
+          </ul>
+        </details>
+
+        <details class="exercise">
+          <summary>👀 Descriptive writing</summary>
+          <ul>
+            <li>Describe the same room twice: once through the eyes of someone who just got good news, once through someone who just got bad news. Don't mention the news.</li>
+            <li>Describe a place using only sound and smell.</li>
+            <li>Pick a very ordinary object and describe it as if it were the most important thing in the world.</li>
+          </ul>
+        </details>
+
+        <details class="exercise">
+          <summary>📝 Poetry &amp; journaling</summary>
+          <ul>
+            <li>Write an eight-line poem about a place you pass every day without really seeing it.</li>
+            <li>Try a list poem: ten things in your bag, each with a feeling attached.</li>
+            <li>Journal: what did you notice today that you'd normally walk past?</li>
+            <li>Write a letter to yourself one year from now.</li>
+          </ul>
+        </details>
       </section>
 
       <!-- FROM THE WRITING DESK (GUIDES) -->
@@ -141,6 +251,39 @@
         </dl>
       </section>
 
+      <!-- GLOSSARY -->
+      <section class="panel" id="glossary">
+        <h2>✎ mini glossary</h2>
+        <dl class="notes-list">
+          <dt>Protagonist</dt>
+          <dd>The main character, whose goals and choices drive the story.</dd>
+
+          <dt>Antagonist</dt>
+          <dd>A character or force that stands in the protagonist's way.</dd>
+
+          <dt>Foreshadowing</dt>
+          <dd>Hints early in a story about something that will happen later.</dd>
+
+          <dt>Red herring</dt>
+          <dd>A clue that points toward a false conclusion, to mislead the reader or the characters.</dd>
+
+          <dt>Unreliable narrator</dt>
+          <dd>A narrator whose account the reader can't completely trust.</dd>
+
+          <dt>In medias res</dt>
+          <dd>Latin for "in the middle of things": starting a story in the middle of the action.</dd>
+
+          <dt>Motif</dt>
+          <dd>An image, idea, or detail that repeats through a story and builds meaning.</dd>
+
+          <dt>Pacing</dt>
+          <dd>How fast or slow events unfold for the reader.</dd>
+
+          <dt>Theme</dt>
+          <dd>The underlying idea or question a story explores. It's not the same as the plot.</dd>
+        </dl>
+      </section>
+
       <!-- RESOURCES -->
       <section class="panel" id="resources">
         <h2>✎ useful finds</h2>
@@ -149,25 +292,50 @@
           <li>🧠 <strong>Thesaurus.com</strong> — quick word-choice help</li>
           <li>✍️ <strong>Hemingway Editor</strong> — spotting dense or unclear sentences</li>
           <li>📚 <strong>Scrivener</strong> — planning and drafting longer projects</li>
-          <li>🕰️ <strong>a kitchen timer</strong> — for sprint-writing in short bursts</li>
+          <li>🕰️ <strong>a kitchen timer</strong> — or use the sprint timer above!</li>
         </ul>
       </section>
 
       <!-- PROCESS -->
       <section class="panel" id="process">
         <h2>✎ the writing process</h2>
-        <p>Some writers outline every beat before typing a single sentence. Others discover the story as they go. Neither is more "correct" — this section walks through both approaches and everything in between, from first idea to final read-through.</p>
+        <p>Every writer works differently, but most projects pass through some version of these stages:</p>
+        <ol class="steps">
+          <li><strong>Collect.</strong> Jot down ideas, scenes, names, and images. No judging yet.</li>
+          <li><strong>Plan.</strong> Outline the whole story, sketch a few key moments, or skip it and explore.</li>
+          <li><strong>Draft.</strong> Get the story down. Don't try to make every sentence perfect.</li>
+          <li><strong>Revise.</strong> Big picture first (structure, characters, pacing), then sentences.</li>
+          <li><strong>Proofread.</strong> Typos, grammar, and punctuation come last.</li>
+          <li><strong>Share.</strong> When it feels ready enough, or when you are.</li>
+        </ol>
+        <p>Plotters plan before they write. Discovery writers (sometimes called "pantsers") find the story as they go. Plenty of people do a bit of both, and neither is more "correct".</p>
       </section>
 
       <!-- LITERATURE -->
       <section class="panel" id="literature">
         <h2>✎ literature &amp; storytelling</h2>
         <p>Understanding how stories work — structure, tension, voice, point of view — makes it easier to notice what you love in the books you read, and to borrow those techniques (not the words) for your own.</p>
+        <p class="sub-title">try this: read like a writer</p>
+        <ul class="plain-list">
+          <li>Pick a chapter you love. How does it open?</li>
+          <li>Where does the tension rise, and what causes it?</li>
+          <li>Which small details do you still remember afterwards?</li>
+          <li>How does each character's dialogue sound different from the others?</li>
+        </ul>
       </section>
 
       <!-- INSPIRATION / TAGS -->
       <section class="panel" id="inspiration">
-        <h2>✎ keep exploring</h2>
+        <h2>✎ inspiration</h2>
+        <p class="sub-title">everyday sparks</p>
+        <ul class="plain-list">
+          <li>Sit somewhere for five minutes and list ten details you'd normally ignore.</li>
+          <li>Look at a photo and ask: what happened right before this moment?</li>
+          <li>Take something ordinary and ask "what if?" about it.</li>
+          <li>Put on a song and write the scene it makes you imagine.</li>
+          <li>Keep a note of odd names, overheard phrases, and strange little details.</li>
+        </ul>
+        <p class="sub-title">keep exploring</p>
         <ul class="tag-cloud">
           <li>#characters</li>
           <li>#worldbuilding</li>
@@ -178,6 +346,39 @@
           <li>#shortstories</li>
           <li>#voice</li>
         </ul>
+      </section>
+
+      <!-- RECOMMENDED READING -->
+      <section class="panel" id="reading">
+        <h2>✎ recommended reading</h2>
+        <ul class="book-list">
+          <li>
+            <strong>On Writing: A Memoir of the Craft</strong>
+            <span class="author">Stephen King</span>
+            <span class="why">Part memoir, part toolbox. Straight talk about habits, drafts, and the work of writing.</span>
+          </li>
+          <li>
+            <strong>Bird by Bird</strong>
+            <span class="author">Anne Lamott</span>
+            <span class="why">Warm, funny advice about first drafts and perfectionism.</span>
+          </li>
+          <li>
+            <strong>Steering the Craft</strong>
+            <span class="author">Ursula K. Le Guin</span>
+            <span class="why">Short chapters with exercises on sound, rhythm, sentences, and point of view.</span>
+          </li>
+          <li>
+            <strong>Writing Down the Bones</strong>
+            <span class="author">Natalie Goldberg</span>
+            <span class="why">All about writing practice and getting words onto the page without self-judgment.</span>
+          </li>
+          <li>
+            <strong>The Elements of Style</strong>
+            <span class="author">William Strunk Jr. &amp; E. B. White</span>
+            <span class="why">A classic, compact style guide. Useful, but some of its "rules" are debated, so treat it as advice, not law.</span>
+          </li>
+        </ul>
+        <p class="idea-note">tip: many libraries lend these books, often as ebooks too ✧</p>
       </section>
 
       <!-- ABOUT -->
