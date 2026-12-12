@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>☆ Suhay's! Writing Room ☆</title>
+  <meta name="description" content="A little corner of the internet for people who love writing: guides, notes, prompts, tools and inspiration.">
+  <meta name="theme-color" content="#ff6ec7">
+
+  <!-- Link preview (Discord, WhatsApp, etc.) -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Suhay's! Writing Room">
+  <meta property="og:description" content="A little corner of the internet for people who love writing.">
+
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Silkscreen:wght@400;700&family=VT323&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#home">Skip to content</a>
+
+<div class="page">
+
+  <!-- BANNER -->
+  <header class="banner">
+    <h1>☆ SUHAY'S! WRITING ROOM ☆</h1>
+    <p class="tagline">a little corner of the internet for people who love writing</p>
+  </header>
+
+  <!-- TICKER -->
+  <div class="ticker" aria-hidden="true">
+    <p class="ticker-text">✧ welcome to my writing room ✧ grab a notebook and stay a while ✧ new prompts added often ✧ est. 2026 ✧</p>
+  </div>
+
+  <div class="layout">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+      <nav aria-label="Main navigation">
+        <div class="side-title">✎ NAVIGATE ✎</div>
+        <div class="nav-list">
+          <a class="nav-btn" href="#home">🏠 Home</a>
+          <a class="nav-btn" href="#guides">📘 Writing Guides</a>
+          <a class="nav-btn" href="#notes">🗒️ Notes &amp; References</a>
+          <a class="nav-btn" href="#prompts">🎲 Prompts &amp; Exercises</a>
+          <a class="nav-btn" href="#resources">🧰 Resources &amp; Tools</a>
+          <a class="nav-btn" href="#process">⚙️ The Writing Process</a>
+          <a class="nav-btn" href="#literature">📖 Literature &amp; Storytelling</a>
+          <a class="nav-btn" href="#inspiration">✨ Inspiration</a>
+          <a class="nav-btn" href="#about">💌 About</a>
+        </div>
+      </nav>
+
+      <div class="visitor-lcd">
+        <div class="label">YOUR VISITS</div>
+        <div class="count" id="visitCount">000001</div>
+      </div>
+
+      <div class="best-viewed">
+        💻 best viewed<br>at 1024×768<br>with curiosity
+      </div>
+    </aside>
+
+    <!-- MAIN -->
+    <main id="home">
+
+      <!-- WELCOME -->
+      <section class="panel">
+        <h2>✎ welcome</h2>
+        <p>Hi, I'm Suhay! This room is for anyone who writes, wants to write, or just likes being around words — beginners and seasoned storytellers alike.</p>
+        <p>Here you'll find guides, references, prompts, tools, and a lot of encouragement. There's no single "right" way to write, so take what's useful and leave the rest.</p>
+      </section>
+
+      <!-- EXPLORE -->
+      <section class="panel" id="explore">
+        <h2>✎ explore the room</h2>
+        <div class="explore-grid">
+          <a class="explore-card" href="#guides"><span class="icon">📘</span><span class="label">Guides</span></a>
+          <a class="explore-card" href="#notes"><span class="icon">🗒️</span><span class="label">Notes</span></a>
+          <a class="explore-card" href="#prompts"><span class="icon">🎲</span><span class="label">Prompts</span></a>
+          <a class="explore-card" href="#resources"><span class="icon">🧰</span><span class="label">Tools</span></a>
+          <a class="explore-card" href="#process"><span class="icon">⚙️</span><span class="label">Process</span></a>
+          <a class="explore-card" href="#literature"><span class="icon">📖</span><span class="label">Stories</span></a>
+          <a class="explore-card" href="#inspiration"><span class="icon">✨</span><span class="label">Inspiration</span></a>
+          <a class="explore-card" href="#about"><span class="icon">💌</span><span class="label">About</span></a>
+        </div>
+      </section>
+
+      <!-- PROMPT GENERATOR -->
+      <section class="panel" id="prompts">
+        <h2>✎ need a little inspiration?</h2>
+        <div class="prompt-box">
+          <div id="promptOutput" aria-live="polite">press the button for a random writing prompt ✧</div>
+          <button class="btn-retro" id="promptBtn" type="button">🎲 GIVE ME A PROMPT</button>
+          <noscript><p class="noscript">This button needs JavaScript to work ✧</p></noscript>
+        </div>
+      </section>
+
+      <!-- FROM THE WRITING DESK (GUIDES) -->
+      <section class="panel" id="guides">
+        <h2>✎ from the writing desk</h2>
+
+        <article class="desk-card">
+          <span class="tag">getting started</span>
+          <h3>What to do when you have no ideas</h3>
+          <p>A short guide on collecting small observations instead of waiting for one big idea to strike.</p>
+        </article>
+
+        <article class="desk-card">
+          <span class="tag">craft</span>
+          <h3>Writing dialogue that sounds real</h3>
+          <p>Notes on rhythm, interruption, and why characters shouldn't always say exactly what they mean.</p>
+        </article>
+
+        <article class="desk-card">
+          <span class="tag">editing</span>
+          <h3>Revising without losing your voice</h3>
+          <p>How to cut and restructure a draft while keeping the parts that sound like you.</p>
+        </article>
+      </section>
+
+      <!-- NOTES & REFERENCES -->
+      <section class="panel" id="notes">
+        <h2>✎ quick notes</h2>
+        <dl class="notes-list">
+          <dt>Comma splice</dt>
+          <dd>Two complete sentences joined by only a comma. Fix it with a full stop, a semicolon, or a comma plus a conjunction (and, but, so).</dd>
+
+          <dt>Point of view</dt>
+          <dd>First person says "I", second person says "you", third person says "he / she / they". Third person can stay close to one character (limited) or know everything (omniscient).</dd>
+
+          <dt>Simile vs. metaphor</dt>
+          <dd>A simile compares using "like" or "as" (she ran like the wind). A metaphor says one thing <em>is</em> another (she was the wind).</dd>
+
+          <dt>Show, don't tell</dt>
+          <dd>A guideline, not a law: use action and detail to let readers feel something, but sometimes plain telling is exactly what a scene needs.</dd>
+        </dl>
+      </section>
+
+      <!-- RESOURCES -->
+      <section class="panel" id="resources">
+        <h2>✎ useful finds</h2>
+        <ul class="resource-list">
+          <li>📓 <strong>Notion</strong> — organising story notes, outlines, and research</li>
+          <li>🧠 <strong>Thesaurus.com</strong> — quick word-choice help</li>
+          <li>✍️ <strong>Hemingway Editor</strong> — spotting dense or unclear sentences</li>
+          <li>📚 <strong>Scrivener</strong> — planning and drafting longer projects</li>
+          <li>🕰️ <strong>a kitchen timer</strong> — for sprint-writing in short bursts</li>
+        </ul>
+      </section>
+
+      <!-- PROCESS -->
+      <section class="panel" id="process">
+        <h2>✎ the writing process</h2>
+        <p>Some writers outline every beat before typing a single sentence. Others discover the story as they go. Neither is more "correct" — this section walks through both approaches and everything in between, from first idea to final read-through.</p>
+      </section>
+
+      <!-- LITERATURE -->
+      <section class="panel" id="literature">
+        <h2>✎ literature &amp; storytelling</h2>
+        <p>Understanding how stories work — structure, tension, voice, point of view — makes it easier to notice what you love in the books you read, and to borrow those techniques (not the words) for your own.</p>
+      </section>
+
+      <!-- INSPIRATION / TAGS -->
+      <section class="panel" id="inspiration">
+        <h2>✎ keep exploring</h2>
+        <ul class="tag-cloud">
+          <li>#characters</li>
+          <li>#worldbuilding</li>
+          <li>#poetry</li>
+          <li>#firstdrafts</li>
+          <li>#editing</li>
+          <li>#journaling</li>
+          <li>#shortstories</li>
+          <li>#voice</li>
+        </ul>
+      </section>
+
+      <!-- ABOUT -->
+      <section class="panel" id="about">
+        <h2>✎ about this room</h2>
+        <p>This site is a work in progress, built one page at a time. New guides, prompts, and resources get added whenever an idea seems worth keeping. Thanks for stopping by — grab a prompt, bookmark a page, and come back whenever you need a little nudge to write. 🤎</p>
+      </section>
+
+    </main>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="buttons88">
+      <div class="btn88">✎ for<br>writers</div>
+      <div class="btn88">est. 2026</div>
+      <div class="btn88">hand-coded<br>HTML + CSS</div>
+    </div>
+    <p>✧ Suhay's! Writing Room ✧ hosted on <a href="https://pages.github.com" target="_blank" rel="noopener">GitHub Pages</a> ✧ last updated Dec 2026 ✧</p>
+  </footer>
+
+</div>
+</body>
+</html>
